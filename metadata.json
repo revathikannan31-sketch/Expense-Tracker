@@ -1,0 +1,4 @@
+{
+  "name": "Simple Expense Tracker",
+  "description": "A simple, static expense tracker app using vanilla JavaScript, HTML, and CSS. Expenses are saved in the browser's local storage."
+}
